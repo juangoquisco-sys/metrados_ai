@@ -1,0 +1,50 @@
+[
+  {
+    "codigo": "01.01",
+    "descripcion": "MURO DE LADRILLO",
+    "unidad": "m2",
+    "categoria": "Arquitectura"
+  },
+  {
+    "codigo": "01.02",
+    "descripcion": "PISO",
+    "unidad": "m2",
+    "categoria": "Arquitectura"
+  },
+  {
+    "codigo": "01.03",
+    "descripcion": "TARRAJEO",
+    "unidad": "m2",
+    "categoria": "Arquitectura"
+  },
+  {
+    "codigo": "02.01",
+    "descripcion": "CONCRETO EN SOBRECIMIENTO",
+    "unidad": "m3",
+    "categoria": "Estructuras"
+  },
+  {
+    "codigo": "02.02",
+    "descripcion": "CONCRETO EN COLUMNA",
+    "unidad": "m3",
+    "categoria": "Estructuras"
+  },
+  {
+    "codigo": "02.03",
+    "descripcion": "CONCRETO EN VIGA",
+    "unidad": "m3",
+    "categoria": "Estructuras"
+  },
+  {
+    "codigo": "02.04",
+    "descripcion": "CONCRETO EN ZAPATA",
+    "unidad": "m3",
+    "categoria": "Estructuras"
+  },
+  {
+    "codigo": "02.05",
+    "descripcion": "CONCRETO EN LOSA",
+    "unidad": "m3",
+    "categoria": "Estructuras"
+  }
+]

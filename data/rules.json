@@ -1,0 +1,74 @@
+{
+  "muro": {
+    "codigo": "01.01",
+    "partida": "MURO DE LADRILLO",
+    "unidad": "m2",
+    "formula": "longitud * altura_referencia",
+    "variables": {
+      "altura_referencia": 2.4
+    }
+  },
+  "piso": {
+    "codigo": "01.02",
+    "partida": "PISO",
+    "unidad": "m2",
+    "formula": "area"
+  },
+  "tarrajeo": {
+    "codigo": "01.03",
+    "partida": "TARRAJEO",
+    "unidad": "m2",
+    "formula": "area"
+  },
+  "sobrecimiento": {
+    "codigo": "02.01",
+    "partida": "CONCRETO EN SOBRECIMIENTO",
+    "unidad": "m3",
+    "formula": "longitud * ancho_referencia * alto_referencia",
+    "variables": {
+      "ancho_referencia": 0.15,
+      "alto_referencia": 0.3
+    }
+  },
+  "columna": {
+    "codigo": "02.02",
+    "partida": "CONCRETO EN COLUMNA",
+    "unidad": "m3",
+    "formula": "cantidad * lado_x * lado_y * altura_referencia",
+    "variables": {
+      "lado_x": 0.25,
+      "lado_y": 0.25,
+      "altura_referencia": 2.8
+    }
+  },
+  "viga": {
+    "codigo": "02.03",
+    "partida": "CONCRETO EN VIGA",
+    "unidad": "m3",
+    "formula": "longitud * ancho_referencia * alto_referencia",
+    "variables": {
+      "ancho_referencia": 0.25,
+      "alto_referencia": 0.4
+    }
+  },
+  "zapata": {
+    "codigo": "02.04",
+    "partida": "CONCRETO EN ZAPATA",
+    "unidad": "m3",
+    "formula": "cantidad * largo_referencia * ancho_referencia * alto_referencia",
+    "variables": {
+      "largo_referencia": 1.2,
+      "ancho_referencia": 1.2,
+      "alto_referencia": 0.4
+    }
+  },
+  "losa": {
+    "codigo": "02.05",
+    "partida": "CONCRETO EN LOSA",
+    "unidad": "m3",
+    "formula": "area * espesor_referencia",
+    "variables": {
+      "espesor_referencia": 0.2
+    }
+  }
+}

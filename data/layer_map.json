@@ -1,0 +1,10 @@
+{
+  "ARQ_MUROS": "muro",
+  "ARQ_PISOS": "piso",
+  "ARQ_TARRAJEO": "tarrajeo",
+  "EST_SOBRECIMIENTO": "sobrecimiento",
+  "EST_COLUMNAS": "columna",
+  "EST_VIGAS": "viga",
+  "EST_ZAPATAS": "zapata",
+  "EST_LOSAS": "losa"
+}
